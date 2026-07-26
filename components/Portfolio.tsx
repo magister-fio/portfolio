@@ -153,23 +153,31 @@ export default function Portfolio() {
 
   const sectionIds = useMemo(() => navItems.map(String), []);
 
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible) setActiveSection(visible.target.id);
-      },
-      { rootMargin: "-25% 0px -58%", threshold: [0.1, 0.25, 0.5, 0.75] },
-    );
+useEffect(() => {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const visibleEntry = entries.find((entry) => entry.isIntersecting);
 
-    sectionIds.forEach((id) => {
-      const section = document.getElementById(id);
-      if (section) observer.observe(section);
-    });
-    return () => observer.disconnect();
-  }, [sectionIds]);
+      if (visibleEntry) {
+        setActiveSection(visibleEntry.target.id);
+      }
+    },
+    {
+      rootMargin: "-30% 0px -60% 0px",
+      threshold: 0,
+    }
+  );
+
+  sectionIds.forEach((id) => {
+    const section = document.getElementById(id);
+
+    if (section) {
+      observer.observe(section);
+    }
+  });
+
+  return () => observer.disconnect();
+}, [sectionIds]);
 
   useEffect(() => {
     const handlePointer = (event: PointerEvent) => {

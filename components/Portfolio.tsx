@@ -21,7 +21,7 @@ type Project = {
   metric: string;
 };
 
-const navItems = ["about", "experience", "projects", "capabilities", "contact"] as const;
+const navItems = ["about", "experience", "projects",  "contact"] as const;
 
 const experiences: Experience[] = [
   {

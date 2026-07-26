@@ -1,0 +1,17 @@
+JUAN PAOLO RAMOS
+Senior Full-Stack & AI Engineer
+
+PLACEHOLDER RESUME
+
+SUMMARY
+Senior engineer focused on reliable full-stack systems and useful AI-powered products.
+Replace this file with Juan's final PDF or DOCX resume.
+
+CORE SKILLS
+Next.js, React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, Redis,
+OpenAI, Claude, RAG, LangChain, LangGraph, Hugging Face, PyTorch.
+
+CONTACT
+Email: juanpaolo.ramos.ph@example.com
+LinkedIn: https://www.linkedin.com/in/juan-paolo-ayuyao-ramos/
+GitHub: https://github.com/magister-fio

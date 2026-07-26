@@ -226,7 +226,7 @@ useEffect(() => {
             </a>
             <a href="mailto:juanpaolo.ramos.ph@gmail.com" aria-label="Email placeholder">
               <MailIcon />
-            </a>s
+            </a>
           </div>
           <p>Built with Next.js, TypeScript, and careful details.</p>
         </div>

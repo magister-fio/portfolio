@@ -46,21 +46,3 @@ The current assistant is intentionally local and requires no API key. Replace `a
 ## Deployment
 
 This project can be deployed to a Node.js host or a Next.js-compatible platform. Add your own domain after deployment.
-
-## Job bid tracker
-
-The portfolio includes a Neon PostgreSQL-backed job tracker at:
-
-```text
-/bid
-```
-
-Features include:
-
-- Create and edit jobs from one shared dialog
-- Delete jobs
-- Search across all job fields
-- Sort every data column in descending/ascending order
-- Automatic creation of the PostgreSQL `jobs` table on first use
-
-Create `.env.local` from `.env.example` and set `DATABASE_URL` to your Neon pooled connection string.

@@ -224,9 +224,9 @@ useEffect(() => {
             <a href="https://www.linkedin.com/in/juan-paolo-ayuyao-ramos" target="_blank" rel="noreferrer" aria-label="LinkedIn placeholder">
               <LinkedInIcon />
             </a>
-            <a href="juanpaolo.ramos.ph@gmail.com" aria-label="Email placeholder">
+            <a href="mailto:juanpaolo.ramos.ph@example.com" aria-label="Email placeholder">
               <MailIcon />
-            </a>
+            </a>s
           </div>
           <p>Built with Next.js, TypeScript, and careful details.</p>
         </div>

@@ -224,7 +224,7 @@ useEffect(() => {
             <a href="https://www.linkedin.com/in/juan-paolo-ayuyao-ramos" target="_blank" rel="noreferrer" aria-label="LinkedIn placeholder">
               <LinkedInIcon />
             </a>
-            <a href="mailto:juanpaolo.ramos.ph@gmail.com" aria-label="Email placeholder">
+            <a href="juanpaolo.ramos.ph@gmail.com" aria-label="Email placeholder">
               <MailIcon />
             </a>
           </div>
